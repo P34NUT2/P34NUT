@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/P34NUT2">
-    <img width="500" src="assets/cyberpunk2077-edgerunners.gif" />
+    <img src="assets/cyberpunk2077-edgerunners.gif" />
   </a>
 </div>
 
@@ -51,7 +51,7 @@ I also have a setup with **Hyprland**.
 
 <br><br>
 
-<div align="center"> 
+
 | P34NUT2's Stats | Ultimate Streak |
 | :---: | :---: |
 | ![Stats](https://github-readme-stats.vercel.app/api?username=P34NUT2&theme=onedark&show_icons=true&hide_border=true&count_private=true) | ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=P34NUT2&theme=onedark&hide_border=true) |
@@ -59,7 +59,7 @@ I also have a setup with **Hyprland**.
 | Most Lang |
 | :---: |
 | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=P34NUT2&theme=onedark&show_icons=true&hide_border=true&layout=compact) |
-</div>
+
 <br>
 
 | 📫 Contact |
