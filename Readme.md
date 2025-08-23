@@ -1,77 +1,77 @@
-<div align="Center">
-<img width="100" src="https://github.com/user-attachments/assets/fae54e71-c962-4868-ad16-f727a0593d00" />
+<div align="center">
+  <img width="100" src="https://github.com/user-attachments/assets/fae54e71-c962-4868-ad16-f727a0593d00" />
+</div>
 
 <div align="center">
-
-<a href="https://github.com/CtorW">
-<img src="https://github.com/user-attachments/assets/77f249fa-d3bf-4ece-aad2-7fe374d1217f" />
-</a>
-
-[![GitHub Followers](https://img.shields.io/github/followers/CtorW?label=Follow&style=social)](https://github.com/CtorW)
-[![GitHub Stars](https://img.shields.io/github/stars/CtorW?style=social)](https://github.com/CtorW)
+  <a href="https://github.com/P34NUT2">
+    <img src="assets/cyberpunk2077-edgerunners.gif" />
+  </a>
 </div>
 
+## 👾 About Me  
 
-🌱 Currently immersed in the world of **Arch Linux**, fascinated by the sleekness of **Hyprland**, and always on the lookout for inspiring **Dotfiles** like **HyDE**, **HyprLuna**, and **End-4 dots**.
+I’m a **Cybersecurity student** currently on my learning path.  
+I really enjoy **Pentesting** and the **Red Team**, but I’m also passionate about **Artificial Intelligence** and **Machine Learning** — so much that I haven’t yet decided which field I want to fully specialize in.  
 
-💻 Passionately building an **Arch Installer** project. 
+💻Right now, I’m working on a **web project** and **AI fine-tuning**, while also learning   more about **pentesting**.  
 
-
-<div align="Center">
-<h1>Skills</h1>
+<div align="center">
+  <h1>🛠️ Skills & Tools</h1>
 </div>
 
-<div align="Center">
+<div align="center">
+  ## 🛠️ Skills & Tools  
 
-| Website | Programming |
-| ------------- | ------------- |
-| <img src="https://skillicons.dev/icons?i=html,css,js,sass,py"/> | <img src="https://skillicons.dev/icons?i=bash,vscode,vscodium,sublime,github"/> |
+- 🐧 Linux (Arch Linux, Bash, Zsh)  
+- 🐍 Python (Scikit-Learn, TensorFlow, SQL, Django)  
+- 💻 C++  
+- 🔎 Cybersecurity & Pentesting: Nmap, Metasploit, Burp Suite, Hydra, Nessus, Maltego, SQLMap 
 
-</div>
+## 🎯 Interests  
 
-<br>
-<br>
-<br>
+- ⚙️ Data Structures & Algorithms (C++)  
+- 🧠 Fundamentals of Artificial Intelligence & Machine Learning  
+- 🔐 Ethical Hacking, Pentesting & Red Teaming  
+- 🌐 Cybersecurity research and offensive security techniques
 
-<div align="Center">
-<h1>Operating Systems</h1>
-
-<img src="https://skillicons.dev/icons?i=windows,arch,linux,mint,ubuntu"/>
 
 </div>
 
 <br>
 <br>
+<br>
+
+<div align="center">
+  <h1>Operating Systems</h1>
+  <img src="https://skillicons.dev/icons?i=windows,arch,linux,mint,ubuntu"/>
+</div>
+I currently run **Arch Linux** with **BSPWM**, fully customized, following the *Arch philosophy: Keep It Simple, Stupid (KISS)* — efficient, fast, and beautiful.  
+I also have a setup with **Hyprland**.
+
+<br>
+<br>
+
+<div align="center">
+  | P34NUT2's Stats | Ultimate Streak |
+  | :---: | :---: |
+  | ![P34NUT2's Stats](https://github-readme-stats.vercel.app/api?username=P34NUT2&theme=onedark&show_icons=true&hide_border=true&count_private=true) | ![P34NUT2's Streak](https://github-readme-streak-stats.herokuapp.com/?user=P34NUT2&theme=onedark&hide_border=true) |
+
+  | Most Lang |
+  | :---: |
+  | ![P34NUT2's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=P34NUT2&theme=onedark&show_icons=true&hide_border=true&layout=compact) |
+</div>
+
+<br>
+<br> 
+
+<div align="center">
+  |‎ ‎ ‎ ‎ Contacts‎ ‎ ‎ ‎ |
+  | :---: |
+  | <a href="mailto:601antoniovillafana@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail"/></a>
 
 | Snake Eating Contributions in the last year |
-| ------------------------------------------|
-| ![snakkeee](https://github.com/user-attachments/assets/767354e9-fe1e-4009-b421-2f49388bfda5) | 
-
-
-
-<div align="Center">
-
-| CtorW's Stats | Ultimate Streak |
-| ------------- | ------------- |
-| ![CtorW's Stats](https://github-readme-stats.vercel.app/api?username=CtorW&theme=onedark&show_icons=true&hide_border=true&count_private=true)  | ![CtorW's Streak](https://github-readme-streak-stats.herokuapp.com/?user=CtorW&theme=onedark&hide_border=true) 
-
-| Most Lang |
-| ----------|
-| ![CtorW's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CtorW&theme=onedark&show_icons=true&hide_border=true&layout=compact) |
-
-
-</div>
-
-<br>
-<br>
-
-<div align="Center">
-
-|‎ ‎ ‎ ‎ Contacts‎ ‎ ‎ ‎ |
-| ----------|
-| <a href="mailto:lorenceisidoro@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail"/> </a> ‎ ‎ ‎ ‎  <a href="https://instagram.com/xir.rence"> <img src="https://skillicons.dev/icons?i=instagram"/> </a> ‎ ‎ ‎ ‎  <a href="[https://instagram.com/xir.rence](https://discord.com/users/729473858179956859)"> <img src="https://skillicons.dev/icons?i=discord"/> </a> |
-
-</div>
+| :---: |
+| ![snakkeee](https://github.com/user-attachments/assets/767354e9-fe1e-4009-b421-2f49388bfda5) |
 
 ------
 
