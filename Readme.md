@@ -19,8 +19,8 @@ I really enjoy **Pentesting** and the **Red Team**, but I’m also passionate ab
   <h1>🛠️ Skills & Tools</h1>
 </div>
 
-<div align="center">
-  ## 🛠️ Skills & Tools  
+<div>
+🛠️ Skills & Tools  
 
 - 🐧 Linux (Arch Linux, Bash, Zsh)  
 - 🐍 Python (Scikit-Learn, TensorFlow, SQL, Django)  
@@ -45,35 +45,33 @@ I really enjoy **Pentesting** and the **Red Team**, but I’m also passionate ab
   <h1>Operating Systems</h1>
   <img src="https://skillicons.dev/icons?i=windows,arch,linux,mint,ubuntu"/>
 </div>
+
 I currently run **Arch Linux** with **BSPWM**, fully customized, following the *Arch philosophy: Keep It Simple, Stupid (KISS)* — efficient, fast, and beautiful.  
 I also have a setup with **Hyprland**.
 
-<br>
-<br>
+<br><br>
 
-<div align="center">
-  | P34NUT2's Stats | Ultimate Streak |
-  | :---: | :---: |
-  | ![P34NUT2's Stats](https://github-readme-stats.vercel.app/api?username=P34NUT2&theme=onedark&show_icons=true&hide_border=true&count_private=true) | ![P34NUT2's Streak](https://github-readme-streak-stats.herokuapp.com/?user=P34NUT2&theme=onedark&hide_border=true) |
+| P34NUT2's Stats | Ultimate Streak |
+| :---: | :---: |
+| ![Stats](https://github-readme-stats.vercel.app/api?username=P34NUT2&theme=onedark&show_icons=true&hide_border=true&count_private=true) | ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=P34NUT2&theme=onedark&hide_border=true) |
 
-  | Most Lang |
-  | :---: |
-  | ![P34NUT2's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=P34NUT2&theme=onedark&show_icons=true&hide_border=true&layout=compact) |
-</div>
-
-<br>
-<br> 
-
-<div align="center">
-  |‎ ‎ ‎ ‎ Contacts‎ ‎ ‎ ‎ |
-  | :---: |
-  | <a href="mailto:601antoniovillafana@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail"/></a>
-
-| Snake Eating Contributions in the last year |
+| Most Lang |
 | :---: |
-| ![snakkeee](https://github.com/user-attachments/assets/767354e9-fe1e-4009-b421-2f49388bfda5) |
+| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=P34NUT2&theme=onedark&show_icons=true&hide_border=true&layout=compact) |
+
+<br><br> 
+
+| 📫 Contact |
+| :---: |
+| <a href="mailto:601antoniovillafana@gmail.com"><img src="https://skillicons.dev/icons?i=gmail"/></a> |
+
+<br><br>
+
+| 🐍 Snake Eating Contributions in the last year |
+| :---: |
+| ![snake](https://github.com/user-attachments/assets/767354e9-fe1e-4009-b421-2f49388bfda5) |
 
 ------
 
-Credit: [Ctorw](https://github.com/CtorW)
-Last Edited on: 12/04/2005
+Credit: [P34NUT2](https://github.com/P34NUT2)  
+Last Edited on: 22/08/2025
