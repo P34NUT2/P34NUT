@@ -3,54 +3,54 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/P34NUT2">
-    <img src="assets/cyberpunk2077-edgerunners.gif" />
-  </a>
+<a href="https://github.com/P34NUT2">
+<img src="assets/cyberpunk2077-edgerunners.gif" />
+</a>
 </div>
 
-## 👾 About Me  
+## 👾 About Me
 
-I’m a **Cybersecurity student** currently on my learning path.  
-I really enjoy **Pentesting** and the **Red Team**, but I’m also passionate about **Artificial Intelligence** and **Machine Learning** — so much that I haven’t yet decided which field I want to fully specialize in.  
+I'm a **Cybersecurity student** on my learning path.
+I'm passionate about **Pentesting** and **Red Team**. I'm the co-leader of my university's hacking team, **Panteras Hacking (PWNTERAS)**. I was number 1 in this team and I never dropped out of the top 3.
 
-💻Right now, I’m working on a **web project** and **AI fine-tuning**, while also learning   more about **pentesting**.  
+💻 Right now I'm preparing for the eJPT certification, and I regularly compete in CTF competitions.
+
+I like data structures and distributed computing. My teacher designed the ADSOA project and taught us how to build it, and it's designed to replace Kubernetes.
+
+My specialization is web exploitation, and sometimes PWN.
+
+Please check out my GitHub, I have a lot of interesting projects.
+[MY CTF-WRITEUPS/SOLUTIONS]
 
 <div align="center">
-  <h1>🛠️ Skills & Tools</h1>
+<h1>🛠️ Skills & Tools</h1>
 </div>
 
-<div>
-🛠️ Skills & Tools  
+- 🐧 Linux
+- 🐍 Python
+- 💻 C++/C
+- ☕ Java
+- 🟨 JavaScript
+- 🔎 Cybersecurity & Pentesting (junior level)
 
-- 🐧 Linux (Arch Linux, Bash, Zsh)  
-- 🐍 Python (Scikit-Learn, TensorFlow, SQL, Django)  
-- 💻 C++  
-- 🔎 Cybersecurity & Pentesting: Nmap, Metasploit, Burp Suite, Hydra, Nessus, Maltego, SQLMap 
+## 🎯 Interests
 
-## 🎯 Interests  
-
-- ⚙️ Data Structures & Algorithms (C++)  
-- 🧠 Fundamentals of Artificial Intelligence & Machine Learning  
-- 🔐 Ethical Hacking, Pentesting & Red Teaming  
+- ⚙️ Data Structures & Algorithms (C++)
+- Distributed computer
+- 🔐 Ethical Hacking, Pentesting & Red Teaming
 - 🌐 Cybersecurity research and offensive security techniques
 
-
-</div>
-
-<br>
 <br>
 <br>
 
 <div align="center">
-  <h1>Operating Systems</h1>
-  <img src="https://skillicons.dev/icons?i=windows,arch,linux,mint,ubuntu"/>
+<h1>Operating Systems</h1>
+<img src="https://skillicons.dev/icons?i=windows,arch,linux,mint,ubuntu"/>
 </div>
 
-I currently run **Arch Linux** with **BSPWM**, fully customized, following the *Arch philosophy: Keep It Simple, Stupid (KISS)* — efficient, fast, and beautiful.  
-I also have a setup with **Hyprland**.
+I currently run **Fedora** and **Kali Linux**, with **Hyprland** and **BSPWM** as my window managers — following the *KISS philosophy: Keep It Simple, Stupid* — efficient, fast, and clean.
 
 <br><br>
-
 
 | P34NUT2's Stats | Ultimate Streak |
 | :---: | :---: |
@@ -75,4 +75,3 @@ I also have a setup with **Hyprland**.
 ------
 
 Credit: [Ctorw](https://github.com/CtorW)
-Last Edited on: 12/04/2005
