@@ -20,7 +20,7 @@ I like data structures and distributed computing. My teacher designed the ADSOA 
 My specialization is web exploitation, and sometimes PWN.
 
 Please check out my GitHub, I have a lot of interesting projects.
-[MY CTF-WRITEUPS/SOLUTIONS](https://github.com/P34NUT2/P34NUT_CTF_WRITEUPS.git)
+[MY CTF-WRITEUPS/SOLUTIONS](https://github.com/P34NUT2/ctf-writeups)
 
 <div align="center">
 <h1>🛠️ Skills & Tools</h1>
